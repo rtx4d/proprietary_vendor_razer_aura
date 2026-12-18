@@ -243,6 +243,7 @@ PRODUCT_COPY_FILES += \
     vendor/razer/aura/proprietary/vendor/radio/qcril_database/upgrade/9_version_update_ecc_table.sql:$(TARGET_COPY_OUT_VENDOR)/radio/qcril_database/upgrade/9_version_update_ecc_table.sql
 
 PRODUCT_PACKAGES += \
+    btaudio_offload_if \
     com.qualcomm.qti.ant@1.0_vendor \
     eglSubDriverAndroid \
     libEGL_adreno \
@@ -280,7 +281,6 @@ PRODUCT_PACKAGES += \
     libadsp_default_listener \
     libadsprpc \
     libbluetooth_audio_session_qti \
-    libbthost_if \
     libbtnv \
     libc2d30_bltlib \
     libcapiv2svacnn \
