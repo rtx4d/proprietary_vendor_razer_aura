@@ -454,7 +454,6 @@ PRODUCT_PACKAGES += \
     com.qtistatic.stats.awb \
     com.qtistatic.stats.pdlib \
     libdepthmapwrapper \
-    audio.primary.sdm845 \
     camera.qcom \
     com.qti.chi.override \
     libFileMux_proprietary \
@@ -464,13 +463,11 @@ PRODUCT_PACKAGES += \
     libacdbloader \
     libacdbrtac \
     libadiertac \
-    libadm \
     libadpcmdec \
     libarcsoft_beautyshot \
     libarcsoft_dualcam_refocus \
     libarcsoft_picselfie_algorithm \
     libaudcal \
-    libaudio_log_utils \
     libcamxfdalgov7 \
     libcamxfdengine \
     libcamxstatscore \
