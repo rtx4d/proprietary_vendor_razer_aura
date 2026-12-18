@@ -256,7 +256,6 @@ PRODUCT_PACKAGES += \
     android.hardware.gatekeeper@1.0-impl-qti \
     android.hardware.keymaster@3.0-impl-qti \
     com.qualcomm.qti.ant@1.0-impl \
-    sound_trigger.primary.sdm845 \
     vendor.qti.esepowermanager@1.0-impl \
     vendor.qti.hardware.bluetooth_sar@1.0-impl \
     vendor.qti.hardware.btconfigstore@1.0-impl \
