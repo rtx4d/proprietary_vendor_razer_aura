@@ -250,118 +250,40 @@ PRODUCT_PACKAGES += \
     libQTapGLES \
     libq3dtools_adreno \
     libq3dtools_esx \
-    android.hardware.gatekeeper@1.0-impl-qti \
-    android.hardware.keymaster@3.0-impl-qti \
-    vendor.qti.esepowermanager@1.0-impl \
-    vendor.qti.hardware.capabilityconfigstore@1.0-impl \
-    vendor.qti.hardware.iop@2.0-impl \
-    vendor.qti.hardware.qteeconnector@1.0-impl \
-    vendor.qti.hardware.sensorscalibrate@1.0-impl \
     vulkan.sdm845 \
     libC2D2 \
     libCB \
-    libGPMTEEC_vendor \
-    libGPQTEEC_vendor \
-    libGPTEE_vendor \
-    libGPreqcancel \
-    libGPreqcancel_svc \
     libOpenCL \
-    libQSEEComAPI \
-    libQTEEConnector_vendor \
-    libSecureUILib \
-    libStDrvInt \
     libadreno_utils \
     libadsprpc \
     libc2d30_bltlib \
-    libcdsp_default_listener \
     libcdsprpc \
-    libcpion \
     libdiag \
     libdisp-aba \
     libdisplayqos \
-    libdrmfs \
-    libdrmtime \
-    libdsutils \
     libfastcvdsp_stub \
     libfastcvopt \
     libgsl \
     libhdr_tm \
-    libidl \
-    libkeymasterdeviceutils \
-    libkeymasterprovision \
-    libkeymasterutils \
     libllvm-glnext \
     libllvm-qcom \
-    libmdmdetect \
-    libminkdescriptor \
-    libminksocket \
-    libmmcamera_faceproc \
-    libmmcamera_faceproc2 \
     libmmosal_vendor \
-    libperfgluelayer \
-    libperipheral_client \
-    libqcbor \
-    libqdi \
-    libqdp \
-    libqisl \
-    libqmi \
     libqmi_cci \
-    libqmi_client_helper \
-    libqmi_client_qmux \
     libqmi_common_so \
-    libqmi_csi \
     libqmi_encdec \
-    libqmiservices \
     libqseed3 \
-    libqti-iopd-client \
-    libqti-iopd \
     libqti-perfd-client \
-    libqti-perfd \
-    libqti-util \
-    librpmb \
-    libscveBlobDescriptor \
-    libscveBlobDescriptor_stub \
-    libscveCommon \
-    libscveCommon_stub \
-    libscveFaceLandmarks \
-    libscveFaceRecognition \
-    libscveObjectSegmentation \
-    libscveObjectSegmentation_stub \
-    libscveObjectTracker \
-    libscveObjectTracker_stub \
-    libscvePanorama \
-    libscvePanorama_lite \
-    libscveScan3D \
     libsdedrm \
     libsdm-color \
     libsdm-diag \
     libsdm-disp-vndapis \
     libsdmextension \
     libsdsprpc \
-    libsecureui \
-    libsecureui_svcsock \
-    libsensorcal \
-    libsensorslog \
-    libsns_device_mode_stub \
-    libsns_fastRPC_util \
-    libsns_low_lat_stream_stub \
-    libsnsdiaglog \
-    libspcom \
-    libspl \
-    libssc \
-    libssc_default_listener \
-    libssd \
-    libsysmon_cdsp_skel \
-    libthermalclient \
-    libtime_genoff \
     libtinyxml2_1 \
-    libtzdrmgenprov \
     libvppclient \
     libvpphvx \
     libvpplibrary \
     libwfdhdcpcp \
-    libwvdrmengine \
-    sensors.ssc \
     vendor.display.color@1.0 \
     vendor.display.color@1.1 \
     vendor.display.color@1.2 \
@@ -369,16 +291,7 @@ PRODUCT_PACKAGES += \
     vendor.display.color@1.4 \
     vendor.display.color@1.5 \
     vendor.display.postproc@1.0 \
-    vendor.qti.esepowermanager@1.0 \
-    vendor.qti.hardware.iop@1.0 \
-    vendor.qti.hardware.iop@2.0 \
-    vendor.qti.hardware.qteeconnector@1.0 \
-    vendor.qti.hardware.scve.objecttracker@1.0 \
-    vendor.qti.hardware.scve.panorama@1.0 \
-    vendor.qti.hardware.sensorscalibrate@1.0 \
-    vendor.qti.hardware.tui_comm@1.0 \
     vendor.qti.hardware.vpp@1.1 \
-    vendor.qti.hardware.vpp@1.2 \
     com.qti.eeprom.truly_cmb433 \
     com.qti.sensor.imx318 \
     com.qti.sensor.imx334 \
@@ -448,7 +361,6 @@ PRODUCT_PACKAGES += \
     libcom.qti.chinodeutils \
     libdualcam_optical_zoom \
     libdualcam_optical_zoom_control \
-    libfastcrc \
     libmmrtpdecoder_proprietary \
     libmmrtpencoder_proprietary \
     libmpbase \
@@ -486,11 +398,18 @@ PRODUCT_PACKAGES += \
     com.qualcomm.qti.uceservice@2.2 \
     com.qualcomm.qti.uceservice@2.3 \
     android.hardware.bluetooth@1.0-impl-qti \
+    android.hardware.gatekeeper@1.0-impl-qti \
+    android.hardware.keymaster@3.0-impl-qti \
     com.qualcomm.qti.ant@1.0-impl \
     fingerprint.sdm845 \
+    vendor.qti.esepowermanager@1.0-impl \
     vendor.qti.hardware.alarm@1.0-impl \
     vendor.qti.hardware.bluetooth_sar@1.0-impl \
     vendor.qti.hardware.btconfigstore@1.0-impl \
+    vendor.qti.hardware.capabilityconfigstore@1.0-impl \
+    vendor.qti.hardware.iop@2.0-impl \
+    vendor.qti.hardware.qteeconnector@1.0-impl \
+    vendor.qti.hardware.sensorscalibrate@1.0-impl \
     lib-imsSDP \
     lib-imscmservice \
     lib-imsdpl \
@@ -505,6 +424,15 @@ PRODUCT_PACKAGES += \
     lib-rtpsl \
     lib-siputility \
     lib-uceservice \
+    libGPMTEEC_vendor \
+    libGPQTEEC_vendor \
+    libGPTEE_vendor \
+    libGPreqcancel \
+    libGPreqcancel_svc \
+    libQSEEComAPI \
+    libQTEEConnector_vendor \
+    libSecureUILib \
+    libStDrvInt \
     libacdb-fts \
     libacdbloader \
     libacdbrtac \
@@ -515,14 +443,19 @@ PRODUCT_PACKAGES += \
     libbtnv \
     libcapiv2svacnn \
     libcapiv2vop \
+    libcdsp_default_listener \
     libcne \
     libcneapiclient \
     libcneoplookup \
     libconfigdb \
+    libcpion \
     libcsd-client \
     libdataitems \
     libdpmqmihal \
+    libdrmfs \
+    libdrmtime \
     libdsi_netctrl \
+    libdsutils \
     libflp \
     libgcs-calwrapper \
     libgcs-ipc \
@@ -530,7 +463,11 @@ PRODUCT_PACKAGES += \
     libgcs \
     libgeofence \
     libhexagon_nn_stub \
+    libidl \
     libizat_core \
+    libkeymasterdeviceutils \
+    libkeymasterprovision \
+    libkeymasterutils \
     liblbs_core \
     liblistenjni \
     liblistensoundmodel2 \
@@ -538,6 +475,11 @@ PRODUCT_PACKAGES += \
     libloc_ds_api \
     liblowi_client \
     liblqe \
+    libmdmdetect \
+    libminkdescriptor \
+    libminksocket \
+    libmmcamera_faceproc \
+    libmmcamera_faceproc2 \
     libmulawdec \
     libnetmgr \
     libnetmgr_common \
@@ -545,12 +487,27 @@ PRODUCT_PACKAGES += \
     libnetmgr_rmnet_ext \
     libnlnetmgr \
     libpdmapper \
+    libperfgluelayer \
+    libperipheral_client \
     libpn553_fw \
+    libqcbor \
     libqcmaputils \
     libqcrilFramework \
     libqcrildatactl \
+    libqdi \
+    libqdp \
+    libqisl \
+    libqmi \
+    libqmi_client_helper \
+    libqmi_client_qmux \
+    libqmi_csi \
+    libqmiservices \
     libqrtr \
     libqsocket \
+    libqti-iopd-client \
+    libqti-iopd \
+    libqti-perfd \
+    libqti-util \
     libqtigef \
     librcc \
     libril-qc-hal-qmi \
@@ -559,15 +516,48 @@ PRODUCT_PACKAGES += \
     libril-qc-radioconfig \
     libril-qcril-hook-oem \
     librilqmiservices \
+    librpmb \
+    libscveBlobDescriptor \
+    libscveBlobDescriptor_stub \
+    libscveCommon \
+    libscveCommon_stub \
+    libscveFaceLandmarks \
+    libscveFaceRecognition \
+    libscveObjectSegmentation \
+    libscveObjectSegmentation_stub \
+    libscveObjectTracker \
+    libscveObjectTracker_stub \
+    libscvePanorama \
+    libscvePanorama_lite \
+    libscveScan3D \
+    libsecureui \
+    libsecureui_svcsock \
+    libsensorcal \
+    libsensorslog \
     libsettings \
+    libsns_device_mode_stub \
+    libsns_fastRPC_util \
+    libsns_low_lat_stream_stub \
+    libsnsdiaglog \
+    libspcom \
+    libspl \
+    libssc \
+    libssc_default_listener \
+    libssd \
+    libsysmon_cdsp_skel \
     libsystem_health_mon \
+    libthermalclient \
+    libtime_genoff \
+    libtzdrmgenprov \
     libwms \
     libwqe \
     libwvhidl \
     libxml \
+    libwvdrmengine \
     qcrild_librilutils \
     qtibus \
     qtimutex \
+    sensors.ssc \
     libasphere \
     libshoebox \
     vendor.qti.data.factory@2.0 \
@@ -576,6 +566,7 @@ PRODUCT_PACKAGES += \
     vendor.qti.data.factory@2.3 \
     vendor.qti.data.mwqem@1.0 \
     vendor.qti.data.slm@1.0 \
+    vendor.qti.esepowermanager@1.0 \
     vendor.qti.hardware.alarm@1.0 \
     vendor.qti.hardware.bluetooth_sar@1.0 \
     vendor.qti.hardware.data.cne.internal.api@1.0 \
@@ -589,7 +580,10 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.data.lce@1.0 \
     vendor.qti.hardware.data.qmi@1.0 \
     vendor.qti.hardware.fm@1.0 \
+    vendor.qti.hardware.iop@1.0 \
+    vendor.qti.hardware.iop@2.0 \
     vendor.qti.hardware.mwqemadapter@1.0 \
+    vendor.qti.hardware.qteeconnector@1.0 \
     vendor.qti.hardware.radio.am@1.0 \
     vendor.qti.hardware.radio.ims@1.0 \
     vendor.qti.hardware.radio.ims@1.1 \
@@ -616,6 +610,11 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.radio.uim_remote_client@1.1 \
     vendor.qti.hardware.radio.uim_remote_client@1.2 \
     vendor.qti.hardware.radio.uim_remote_server@1.0 \
+    vendor.qti.hardware.scve.objecttracker@1.0 \
+    vendor.qti.hardware.scve.panorama@1.0 \
+    vendor.qti.hardware.sensorscalibrate@1.0 \
+    vendor.qti.hardware.tui_comm@1.0 \
+    vendor.qti.hardware.vpp@1.2 \
     vendor.qti.ims.callcapability@1.0 \
     vendor.qti.ims.callinfo@1.0 \
     vendor.qti.ims.factory@1.0 \
