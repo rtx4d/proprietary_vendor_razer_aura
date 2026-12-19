@@ -243,8 +243,6 @@ PRODUCT_COPY_FILES += \
     vendor/razer/aura/proprietary/vendor/radio/qcril_database/upgrade/9_version_update_ecc_table.sql:$(TARGET_COPY_OUT_VENDOR)/radio/qcril_database/upgrade/9_version_update_ecc_table.sql
 
 PRODUCT_PACKAGES += \
-    btaudio_offload_if \
-    com.qualcomm.qti.ant@1.0_vendor \
     eglSubDriverAndroid \
     libEGL_adreno \
     libGLESv1_CM_adreno \
@@ -252,13 +250,9 @@ PRODUCT_PACKAGES += \
     libQTapGLES \
     libq3dtools_adreno \
     libq3dtools_esx \
-    android.hardware.bluetooth@1.0-impl-qti \
     android.hardware.gatekeeper@1.0-impl-qti \
     android.hardware.keymaster@3.0-impl-qti \
-    com.qualcomm.qti.ant@1.0-impl \
     vendor.qti.esepowermanager@1.0-impl \
-    vendor.qti.hardware.bluetooth_sar@1.0-impl \
-    vendor.qti.hardware.btconfigstore@1.0-impl \
     vendor.qti.hardware.capabilityconfigstore@1.0-impl \
     vendor.qti.hardware.iop@2.0-impl \
     vendor.qti.hardware.qteeconnector@1.0-impl \
@@ -277,13 +271,8 @@ PRODUCT_PACKAGES += \
     libSecureUILib \
     libStDrvInt \
     libadreno_utils \
-    libadsp_default_listener \
     libadsprpc \
-    libbluetooth_audio_session_qti \
-    libbtnv \
     libc2d30_bltlib \
-    libcapiv2svacnn \
-    libcapiv2vop \
     libcdsp_default_listener \
     libcdsprpc \
     libcpion \
@@ -295,18 +284,12 @@ PRODUCT_PACKAGES += \
     libdsutils \
     libfastcvdsp_stub \
     libfastcvopt \
-    libgcs-calwrapper \
-    libgcs-ipc \
-    libgcs-osal \
-    libgcs \
     libgsl \
     libhdr_tm \
     libidl \
     libkeymasterdeviceutils \
     libkeymasterprovision \
     libkeymasterutils \
-    liblistenjni \
-    liblistensoundmodel2 \
     libllvm-glnext \
     libllvm-qcom \
     libmdmdetect \
@@ -315,7 +298,6 @@ PRODUCT_PACKAGES += \
     libmmcamera_faceproc \
     libmmcamera_faceproc2 \
     libmmosal_vendor \
-    libmulawdec \
     libperfgluelayer \
     libperipheral_client \
     libqcbor \
@@ -388,8 +370,6 @@ PRODUCT_PACKAGES += \
     vendor.display.color@1.5 \
     vendor.display.postproc@1.0 \
     vendor.qti.esepowermanager@1.0 \
-    vendor.qti.hardware.bluetooth_sar@1.0 \
-    vendor.qti.hardware.fm@1.0 \
     vendor.qti.hardware.iop@1.0 \
     vendor.qti.hardware.iop@2.0 \
     vendor.qti.hardware.qteeconnector@1.0 \
@@ -458,29 +438,20 @@ PRODUCT_PACKAGES += \
     libFileMux_proprietary \
     libOmxVideoDSMode \
     libOmxVpp \
-    libacdb-fts \
-    libacdbloader \
-    libacdbrtac \
-    libadiertac \
-    libadpcmdec \
     libarcsoft_beautyshot \
     libarcsoft_dualcam_refocus \
     libarcsoft_picselfie_algorithm \
-    libaudcal \
     libcamxfdalgov7 \
     libcamxfdengine \
     libcamxstatscore \
     libcamxtintlessalgo \
     libcom.qti.chinodeutils \
-    libcsd-client \
     libdualcam_optical_zoom \
     libdualcam_optical_zoom_control \
     libfastcrc \
     libmmrtpdecoder_proprietary \
     libmmrtpencoder_proprietary \
     libmpbase \
-    libqtigef \
-    libsmwrapper \
     libsnsapi \
     libswregistrationalgo \
     libwfdcodecv4l2_proprietary \
@@ -502,10 +473,10 @@ PRODUCT_PACKAGES += \
     libwfduibcsrc_proprietary \
     libwfduibcsrcinterface_proprietary \
     libwfdutils_proprietary \
-    libasphere \
-    libshoebox \
     vendor.qti.hardware.wifidisplaysession@1.0_vendor \
     vendor.qti.hardware.wifidisplaysessionl@1.0-halimpl \
+    btaudio_offload_if \
+    com.qualcomm.qti.ant@1.0_vendor \
     com.qualcomm.qti.dpm.api@1.0_vendor \
     com.qualcomm.qti.imscmservice@2.0 \
     com.qualcomm.qti.imscmservice@2.1 \
@@ -514,8 +485,12 @@ PRODUCT_PACKAGES += \
     com.qualcomm.qti.uceservice@2.1 \
     com.qualcomm.qti.uceservice@2.2 \
     com.qualcomm.qti.uceservice@2.3 \
+    android.hardware.bluetooth@1.0-impl-qti \
+    com.qualcomm.qti.ant@1.0-impl \
     fingerprint.sdm845 \
     vendor.qti.hardware.alarm@1.0-impl \
+    vendor.qti.hardware.bluetooth_sar@1.0-impl \
+    vendor.qti.hardware.btconfigstore@1.0-impl \
     lib-imsSDP \
     lib-imscmservice \
     lib-imsdpl \
@@ -530,22 +505,40 @@ PRODUCT_PACKAGES += \
     lib-rtpsl \
     lib-siputility \
     lib-uceservice \
+    libacdb-fts \
+    libacdbloader \
+    libacdbrtac \
+    libadiertac \
+    libadsp_default_listener \
+    libaudcal \
+    libbluetooth_audio_session_qti \
+    libbtnv \
+    libcapiv2svacnn \
+    libcapiv2vop \
     libcne \
     libcneapiclient \
     libcneoplookup \
     libconfigdb \
+    libcsd-client \
     libdataitems \
     libdpmqmihal \
     libdsi_netctrl \
     libflp \
+    libgcs-calwrapper \
+    libgcs-ipc \
+    libgcs-osal \
+    libgcs \
     libgeofence \
     libhexagon_nn_stub \
     libizat_core \
     liblbs_core \
+    liblistenjni \
+    liblistensoundmodel2 \
     libloc_api_v02 \
     libloc_ds_api \
     liblowi_client \
     liblqe \
+    libmulawdec \
     libnetmgr \
     libnetmgr_common \
     libnetmgr_nr_fusion \
@@ -558,6 +551,7 @@ PRODUCT_PACKAGES += \
     libqcrildatactl \
     libqrtr \
     libqsocket \
+    libqtigef \
     librcc \
     libril-qc-hal-qmi \
     libril-qc-logger \
@@ -574,6 +568,8 @@ PRODUCT_PACKAGES += \
     qcrild_librilutils \
     qtibus \
     qtimutex \
+    libasphere \
+    libshoebox \
     vendor.qti.data.factory@2.0 \
     vendor.qti.data.factory@2.1 \
     vendor.qti.data.factory@2.2 \
@@ -581,6 +577,7 @@ PRODUCT_PACKAGES += \
     vendor.qti.data.mwqem@1.0 \
     vendor.qti.data.slm@1.0 \
     vendor.qti.hardware.alarm@1.0 \
+    vendor.qti.hardware.bluetooth_sar@1.0 \
     vendor.qti.hardware.data.cne.internal.api@1.0 \
     vendor.qti.hardware.data.cne.internal.constants@1.0 \
     vendor.qti.hardware.data.cne.internal.server@1.0 \
@@ -591,6 +588,7 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.data.latency@1.0 \
     vendor.qti.hardware.data.lce@1.0 \
     vendor.qti.hardware.data.qmi@1.0 \
+    vendor.qti.hardware.fm@1.0 \
     vendor.qti.hardware.mwqemadapter@1.0 \
     vendor.qti.hardware.radio.am@1.0 \
     vendor.qti.hardware.radio.ims@1.0 \
@@ -645,8 +643,6 @@ PRODUCT_PACKAGES += \
     libscveT2T_skel \
     libsns_device_mode_skel \
     libsns_low_lat_stream_skel \
-    com.qualcomm.qti.ant@1.0 \
-    libantradio \
     libmmosal \
     libmmparser_lite \
     libmmrtpdecoder \
@@ -669,12 +665,14 @@ PRODUCT_PACKAGES += \
     libwfdmmsrc_system \
     libwfdservice \
     vendor.qti.hardware.wifidisplaysession@1.0 \
+    com.qualcomm.qti.ant@1.0 \
     com.qualcomm.qti.dpm.api@1.0 \
     lib-imscamera \
     lib-imsvideocodec \
     lib-imsvt \
     lib-imsvtextutils \
     lib-imsvtutils \
+    libantradio \
     libdiag_system \
     libdpmctmgr \
     libdpmfdmgr \
